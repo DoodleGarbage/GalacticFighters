@@ -1,6 +1,6 @@
 [
 	{
-		"Name":"Bloshy Blu",
+		"Name":"Blosh Blu",
 		"FullProfile":"vanilla:BloshFullProfile",
 		"MiniProfile":"vanilla:BloshMiniProfile", 
 		"Type":0, 
@@ -167,7 +167,7 @@
 	{
 		"Name":"Tuber",
 		"FullProfile":"vanilla:TuberFullProfile",
-		"MiniProfile":"vanilla:TrooperMiniProfile", 
+		"MiniProfile":"vanilla:TuberMiniProfile", 
 		"Type":1, 
 		"Health":20, 
 		"Defense": 1, 
